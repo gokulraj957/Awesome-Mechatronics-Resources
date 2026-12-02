@@ -79,6 +79,7 @@ A curated collection of tools, libraries, datasheets, frameworks, and learning r
 ## 📚 Learning Resources
 - [Embedded Systems (Coursera – University of Colorado)](https://www.coursera.org/specializations/iot)
 - [Arduino Official Tutorials](https://docs.arduino.cc/tutorials/)
+- [BotsTest](https://botstest.com/) — [Robotics learning roadmaps](https://botstest.com/roadmaps/) for tabletop arm projects, motion planning, and robot perception
 - [Great Scott! (YouTube)](https://www.youtube.com/@greatscottlab) — electronics and embedded projects
 - [GreatScott & Andreas Spiess (YouTube)](https://www.youtube.com/@AndreasSpiess) — IoT and ESP32-focused content
 - [All About Circuits](https://www.allaboutcircuits.com/) — electronics theory and reference articles
